@@ -1,7 +1,5 @@
-# Larper showcase assets
+# Larper media
 
-Campaign artwork and Larry video provided by the site owner from Larper's own marketing materials. WebP artwork is optimized from the supplied PNGs; the MP4 is an optimized muted copy of the supplied seven-second launch video.
+- `larper-landing.webp` — capture of the public larpr.dev landing (December 2026), the product's current identity: dark pixel-art lighthouse scene with mint green accents, LinkedIn and X as the launch networks.
 
-product-home.jpg and product-networks.jpg are real browser captures of https://larpr.dev/, showing its public experience and per-network preview section. They do not depict an authenticated editor.
-
-Keep the provenance distinction when replacing images or editing captions.
+Earlier campaign assets built around the retired Larry mascot (launch film, poster, artwork) and captures of the previous UI were removed when the showcase moved to this identity.

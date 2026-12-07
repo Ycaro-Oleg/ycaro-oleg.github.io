@@ -7,7 +7,9 @@
       <h2 id="work-title">{{ partial "t.html" (dict "en" "Things I'm building" "pt" "O que estou construindo") }}</h2>
       <a class="text-link" href="{{ .Site.Params.github }}" target="_blank" rel="noopener">GitHub</a>
     </div>
-    {{ partial "larper_showcase.html" . }}
+    {{ partial "globetrot_showcase.html" . }}
+    {{ partial "larper_card.html" . }}
+    <div class="experiments-heading"><h3>{{ partial "t.html" (dict "en" "Other experiments" "pt" "Outros experimentos") }}</h3><div class="project-filters" aria-label="Projects / Projetos" data-js-only><button type="button" data-project-filter="all" aria-pressed="true">{{ partial "t.html" (dict "en" "All" "pt" "Todos") }}</button><button type="button" data-project-filter="open-source" aria-pressed="false">Open source</button><button type="button" data-project-filter="web" aria-pressed="false">Web apps</button></div></div>
     <div class="secondary-projects">
       <a class="tetris-project" data-reveal="picture" data-project-kind="open-source" href="https://github.com/Ycaro-Oleg/omarchy-my-tetris">
         <div class="tetris-art" aria-hidden="true">
@@ -39,7 +41,7 @@
       <h2 id="about-title">{{ partial "t.html" (dict "en" "The mind behind it" "pt" "A mente por aqui") }}</h2>
       <p class="about-lead" data-reveal>{{ partial "t.html" (dict "en" "I like understanding how things work. Then building my own." "pt" "Gosto de entender como as coisas funcionam. E depois construir as minhas.") }}</p>
       <p data-reveal>{{ partial "t.html" (dict "en" "I'm a software engineer based in Fortaleza, Brazil, with 4+ years building systems for government and enterprise clients. Rails, React, integrations, production problems. Whatever the work needs." "pt" "Sou engenheiro de software em Fortaleza, com mais de 4 anos construindo sistemas para clientes governamentais e corporativos. Rails, React, integrações, problemas em produção. O que o projeto precisar.") }}</p>
-      <p data-reveal>{{ partial "t.html" (dict "en" "This is where I write about building products, the detours that turn into projects, and the things I'm figuring out along the way. Right now, that means Larper." "pt" "Esse é o espaço onde escrevo sobre criar produtos, os desvios que viram projetos e as coisas que vou entendendo pelo caminho. Agora, isso significa Larper.") }}</p>
+      <p data-reveal>{{ partial "t.html" (dict "en" "This is where I write about building products, the detours that turn into projects, and the things I'm figuring out along the way. Right now, that means Globetrot and Larper." "pt" "Esse é o espaço onde escrevo sobre criar produtos, os desvios que viram projetos e as coisas que vou entendendo pelo caminho. Agora, isso significa Globetrot e Larper.") }}</p>
       <div class="about-links"><a class="text-link" href="{{ "/resume/" | relURL }}">{{ partial "t.html" (dict "en" "My experience" "pt" "Minha experiência") }}</a><a class="text-link" href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></div>
       <div class="skills-line" id="skills"><span>Ruby on Rails</span><span>React & Next.js</span><span>PostgreSQL</span><span>APIs & AI</span><span>CI/CD</span></div>
     </div>

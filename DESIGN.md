@@ -46,3 +46,13 @@ Omarchy Tetris now explicitly describes its top-ten downloads at the Omarchy Qua
 The résumé is a secondary hero action. RSS remains available for existing subscribers and autodiscovery, while the visible footer/archive links are removed. Language controls use compact rounded buttons and local inline Brazil/US flags.
 
 Light colors: #f6f7f9 ground, #edf0f3 surfaces, #232d38 graphite text, #556371 secondary text, #e7bd45 muted gold and #176b46 Larper actions. Product/campaign images retain their original brand colors.
+
+## Third pass: Globetrot leads, Larper in its current identity
+
+Owner direction (December 2026): Globetrot becomes the primary case and Larper stays as a second, distinct card. The Larry mascot is retired — the launch film, poster, campaign artwork, mascot mark and the previous UI captures are removed.
+
+The main case reuses the tabbed product viewer with two fresh public captures of globetrot.com.br (landing and map) and links to both the product and its public repository. Globetrot keeps its own brand colors: neutral dark viewer chrome with the product's red-orange as the action color.
+
+Larper moves to a dedicated card that borrows the product's current lighthouse identity: deep green-black ground, white and mint headline, one capture of the current larpr.dev landing. Copy follows the live product — LinkedIn and X today, other networks on the way. The card stays dark in both themes, like the other product material.
+
+The hero desk shows Globetrot on the screen layer and the new Larper landing as the floating art layer. No usage claims or statistics were added; captures show public pages only. Legacy first-pass selectors in app.css remain unused and untouched.

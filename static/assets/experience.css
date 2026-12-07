@@ -201,3 +201,26 @@ html:has(.media-dialog[open]){overflow:hidden}
 [data-theme="light"] .desk-screen{box-shadow:0 20px 45px #202d3821} /* taste-skill-ignore: softer shadow on the floating product capture in light mode. */
 [data-theme="light"] .desk-art{box-shadow:0 12px 28px #202d3826} /* taste-skill-ignore: softer shadow on the suspended campaign artwork in light mode. */
 @media(max-width:600px){.studio-actions .button{padding-inline:13px;gap:12px}}
+
+/* Pass 3: Globetrot leads; Larper card in its current identity */
+.case-media.is-single{grid-template-columns:1fr}
+.button-globetrot{background:#e8442e;color:#fff}
+.case-globetrot .product-viewer{background:#10151c}
+.case-globetrot .viewer-tabs{background:#1d2630;color:#d7dee6}
+.case-globetrot .viewer-tabs button[aria-selected="true"]{background:#e8442e;color:#fff}
+.case-globetrot .viewer-tabs button:hover{background:#2a3542}
+.case-globetrot .product-panel figcaption{color:#aab6c2}
+.larper-case{display:grid;grid-template-columns:1fr 1.25fr;gap:6%;align-items:center;background:#0b1411;color:#dfeee4;border-radius:12px;padding:40px;margin-top:28px}
+.larper-case .case-name h3{color:#fff}
+.larper-lead{font-size:clamp(24px,2.6vw,31px);line-height:1.22;letter-spacing:-.02em;color:#fff;font-weight:700;margin-top:14px}
+.larper-green{color:#2fd573}
+.larper-case-copy>p:not(.larper-lead){margin-top:18px;font-size:16px;line-height:1.7;color:#b9cbbf;max-width:48ch}
+.larper-case .feature-links{margin-top:24px;gap:24px}
+.larper-case .button-larper{background:#2fd573;color:#06130b}
+.larper-case .text-link{color:#9fd8b4}
+.larper-capture{position:relative;display:block;border-radius:8px;overflow:hidden;background:#060d09}
+.larper-capture img{display:block;width:100%;height:auto}
+[data-theme="light"] .larper-case{background:#0b1411;color:#dfeee4}
+[data-theme="light"] .larper-case .button-larper{background:#2fd573;color:#06130b}
+@media(max-width:800px){.larper-case{grid-template-columns:1fr;gap:28px;padding:30px}}
+@media(max-width:600px){.larper-case{padding:24px 18px;border-radius:8px}.larper-lead{font-size:24px}.larper-case-copy>p:not(.larper-lead){font-size:15px}}

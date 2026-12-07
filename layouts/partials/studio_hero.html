@@ -3,11 +3,11 @@
     <h1 id="studio-title" class="studio-title">{{ partial "t.html" (dict "en" "Ideas in production." "pt" "Ideias em produção.") }}</h1>
     <p class="studio-bio">{{ partial "t.html" (dict "en" "I'm Ycaro Pires. Software engineer, building products of my own and writing about what happens along the way." "pt" "Sou Ycaro Pires. Engenheiro de software, construindo meus produtos e escrevendo sobre o que acontece pelo caminho.") }}</p>
     <div class="studio-actions"><a class="button" href="#projects">{{ partial "t.html" (dict "en" "Explore projects" "pt" "Explorar projetos") }} <span aria-hidden="true">↘</span></a><a class="button button-resume" href="{{ "/resume/" | relURL }}">{{ partial "t.html" (dict "en" "View résumé" "pt" "Ver currículo") }} <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6M9 16h6"/></svg></a></div>
-    <p class="studio-focus">{{ partial "t.html" (dict "en" "Currently building" "pt" "Agora construindo") }} <a href="#projects">Larper</a><span aria-hidden="true">↗</span></p>
+    <p class="studio-focus">{{ partial "t.html" (dict "en" "Currently building" "pt" "Agora construindo") }} <a href="#projects">Globetrot</a> <span aria-hidden="true">·</span> <a href="#larper">Larper</a><span aria-hidden="true">↗</span></p>
   </div>
-  <div class="studio-desk" data-desk aria-label="Larper">
-    <a class="desk-screen" href="#projects"><div class="screen-bar"><span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>larpr.dev</span><span aria-hidden="true">↗</span></div><img src="{{ "media/larper/product-home.jpg" | relURL }}" alt="Larper website / Site do Larper" width="1200" height="800" fetchpriority="high"></a>
-    <a class="desk-art" href="#larper-gallery"><img src="{{ "media/larper/larry-poster.webp" | relURL }}" alt="Larry, Larper" width="960" height="1200"></a>
+  <div class="studio-desk" data-desk aria-label="Globetrot & Larper">
+    <a class="desk-screen" href="#projects"><div class="screen-bar"><span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>globetrot.com.br</span><span aria-hidden="true">↗</span></div><img src="{{ "media/globetrot/globetrot-home.webp" | relURL }}" alt="Globetrot website / Site do Globetrot" width="1400" height="638" fetchpriority="high"></a>
+    <a class="desk-art" href="#larper"><img src="{{ "media/larper/larper-landing.webp" | relURL }}" alt="Larper" width="1400" height="635"></a>
     <a class="desk-author" href="#about"><img src="{{ "media/portrait.webp" | relURL }}" alt="Ycaro Pires" width="160" height="160"><span>{{ partial "t.html" (dict "en" "The person building it" "pt" "Quem está construindo") }}</span></a>
   </div>
 </section>
